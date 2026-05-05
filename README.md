@@ -84,6 +84,3 @@ SellBuddy is a modern, full-stack campus marketplace designed to help students b
    cd client
    npm run dev
    ```
-
-## 📄 License
-This project is licensed under the ISC License.
