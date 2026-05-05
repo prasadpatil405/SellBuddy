@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-srm-blue: #004b91;
+  --color-srm-gold: #f1b31c;
+  --color-srm-blue-dark: #003669;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+  
+  .btn-primary {
+    @apply bg-srm-blue text-white px-6 py-2.5 rounded-full font-semibold transition-all duration-300 hover:bg-srm-blue-dark hover:scale-105 active:scale-95 shadow-lg shadow-srm-blue/20;
+  }
+  
+  .btn-gold {
+    @apply bg-srm-gold text-srm-blue px-6 py-2.5 rounded-full font-semibold transition-all duration-300 hover:brightness-110 hover:scale-105 active:scale-95 shadow-lg shadow-srm-gold/20;
+  }
+
+  .card-premium {
+    @apply bg-white rounded-2xl border border-slate-100 shadow-sm transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 overflow-hidden;
+  }
+
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-srm-blue to-blue-500 font-bold;
+  }
+}
+
+/* Custom Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
